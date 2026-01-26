@@ -20,9 +20,9 @@ The CRAN version can be installed from within R using:
 utils::install.packages("pbv")
 ```
 
-#### GitHub version `pbv` 0.6-9 (2024-03-19)
+#### GitHub version `pbv` 0.6-17 (2026-01-26)
 
-[![](https://img.shields.io/badge/github%20version-0.6--9-orange.svg)](https://github.com/alexanderrobitzsch/pbv)&#160;&#160;
+[![](https://img.shields.io/badge/github%20version-0.6--17-orange.svg)](https://github.com/alexanderrobitzsch/pbv)&#160;&#160;
 
 The version hosted [here](https://github.com/alexanderrobitzsch/pbv) is the development version of `pbv`. 
 The GitHub version can be installed using `devtools` as:
