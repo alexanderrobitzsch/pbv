@@ -1,8 +1,8 @@
 Package: pbv
 Type: Package
 Title: Probabilities for Bivariate Normal Distribution
-Version: 0.6-9
-Date: 2024-03-19 11:19:01
+Version: 0.6-27
+Date: 2026-12-12 22:39:51
 Author: Alexander Robitzsch [aut,cre] (<https://orcid.org/0000-0002-8226-3132>)
 Maintainer: Alexander Robitzsch <robitzsch@ipn.uni-kiel.de>
 Description: 
@@ -18,6 +18,5 @@ Enhances:
 LinkingTo: 
     Rcpp, RcppArmadillo
 URL: 
-    https://github.com/alexanderrobitzsch/pbv,
-    https://sites.google.com/view/alexander-robitzsch/software
+    https://github.com/alexanderrobitzsch/pbv
 License: GPL (>= 2)
